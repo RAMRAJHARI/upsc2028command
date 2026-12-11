@@ -1,0 +1,11 @@
+{
+  "name": "Northstar UPSC 2028 Command Centre",
+  "short_name": "Northstar 2028",
+  "description": "A personal UPSC preparation, focus and wellbeing companion.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#101b2d",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
