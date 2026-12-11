@@ -1,6 +1,6 @@
 # Northstar — UPSC 2028 Mobile Command Centre
 
-A responsive, installable Progressive Web App (PWA) for UPSC preparation, daily planning, revision, focus and wellbeing. No build step, backend, account or paid hosting required.
+A responsive, installable Progressive Web App (PWA) for UPSC preparation, daily planning, revision, focus and wellbeing. The newspaper tracker stores short newspaper briefs against the syllabus and builds a separate, tag-based checklist of study topics (for example, Supreme Court and CJI) that can be ticked off independently. No build step, backend, account or paid hosting required.
 
 ## Publish on GitHub Pages
 1. Create a GitHub repository.
